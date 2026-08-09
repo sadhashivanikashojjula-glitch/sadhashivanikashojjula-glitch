@@ -1,16 +1,76 @@
-## Hi there 👋
+# Hi 👋 I'm Sadashivani
 
-<!--
-**sadhashivanikashojjula-glitch/sadhashivanikashojjula-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student  
+💻 Aspiring AI & Machine Learning Developer  
+🌱 Currently learning Python, Machine Learning, Deep Learning & NLP
 
-Here are some ideas to get you started:
+I’m a Computer Science student passionate about programming, Artificial Intelligence and Machine Learning. I enjoy learning new technologies, working with datasets, and building practical projects to strengthen my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### Programming
+- Python
+- C
+
+### Data Science & Machine Learning
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- Data Analysis
+- Exploratory Data Analysis (EDA)
+- Data Cleaning
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+
+### Tools & Platforms
+- Git
+- GitHub
+- Google Colab
+- Kaggle
+
+## 🚀 Projects
+
+### 🎬 IMDB Movie Review Sentiment Analysis
+Built a Natural Language Processing project to classify movie reviews as positive or negative using a pre-trained Transformer model from Hugging Face.
+
+### 📊 Data Analysis & Machine Learning Projects
+Worked on practical projects involving:
+- Data cleaning
+- Exploratory Data Analysis
+- Data visualization
+- Regression
+- Classification
+- Decision Trees
+- Clustering
+
+## 📜 Certifications
+
+- Python Certification
+- Artificial Intelligence / Machine Learning Certifications
+
+## 🌱 Currently Learning
+
+- Advanced Python
+- Machine Learning
+- Deep Learning
+- NLP
+- Transformers & Attention Mechanisms
+- Data Structures & Algorithms
+
+## 🎯 Goals
+
+- Build more real-world AI & Machine Learning projects
+- Improve my problem-solving and programming skills
+- Contribute to open-source projects
+- Continue growing as a Computer Science professional
+
+## 🔗 Connect With Me
+
+- 💼 LinkedIn: [[My LinkedIn](https://www.linkedin.com/in/sadhashivani-k-044580403)]
+- 📊 Kaggle: [[My Kaggle](https://www.kaggle.com/sadhashivanik)]
+
+  ---
+
+⭐ Thanks for visiting my profile!
