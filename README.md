@@ -4,7 +4,9 @@
 💻 Aspiring AI & Machine Learning Developer  
 🌱 Currently learning Python, Machine Learning, Deep Learning & NLP
 </b>
+- 🎓 **Education:** 2nd Year Diploma Student in Computer Science Engineering (CSE) at Government Polytechnic, Masab Tank
 
+- 
 I’m a Computer Science student passionate about <b>programming, Artificial Intelligence</b> and <b>Machine Learning.</b> I enjoy learning new technologies, working with datasets, and building practical projects to strengthen my skills.
 
 ## 🛠️ Skills
@@ -17,16 +19,11 @@ I’m a Computer Science student passionate about <b>programming, Artificial Int
 - NumPy
 - Pandas
 - Matplotlib
-- Scikit-learn
 - Data Analysis
 - Exploratory Data Analysis (EDA)
 - Data Cleaning
-- Machine Learning
-- Deep Learning
-- Natural Language Processing (NLP)
 
 ### Tools & Platforms
-- Git
 - GitHub
 - Google Colab
 - Kaggle
