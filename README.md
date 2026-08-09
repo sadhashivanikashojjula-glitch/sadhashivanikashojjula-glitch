@@ -1,10 +1,11 @@
 # Hi 👋 I'm Sadashivani
 
-🎓 Computer Science Engineering Student  
+<b>🎓 Computer Science Engineering Student  
 💻 Aspiring AI & Machine Learning Developer  
 🌱 Currently learning Python, Machine Learning, Deep Learning & NLP
+</b>
 
-I’m a Computer Science student passionate about programming, Artificial Intelligence and Machine Learning. I enjoy learning new technologies, working with datasets, and building practical projects to strengthen my skills.
+I’m a Computer Science student passionate about <b>programming, Artificial Intelligence</b> and <b>Machine Learning.</b> I enjoy learning new technologies, working with datasets, and building practical projects to strengthen my skills.
 
 ## 🛠️ Skills
 
