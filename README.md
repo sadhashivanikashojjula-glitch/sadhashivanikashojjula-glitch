@@ -67,7 +67,7 @@ Worked on practical projects involving:
   
 ## 📬 Connect With Me
 
-- 💼 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([PASTE_YOUR_LINKEDIN_URL_HERE](https://www.linkedin.com/in/sadhashivani-k-044580403))
+- 💼 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sadhashivani-k-044580403)
 - 🏆 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)]((https://www.kaggle.com/sadhashivanik))
 - 
   ---
